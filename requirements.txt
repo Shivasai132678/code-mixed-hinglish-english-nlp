@@ -1,0 +1,9 @@
+transformers
+sacrebleu
+rouge-score
+datasets
+torch
+pandas
+scikit-learn
+ipykernel
+pytest
